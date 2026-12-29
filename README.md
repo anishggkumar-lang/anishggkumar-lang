@@ -1,9 +1,9 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:6a11cb&height=250&section=header&text=ANISH%20KUMAR%20G&fontSize=60&fontColor=00e5ff" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:6a11cb&height=250&section=header&text=Software%20Developer%20&fontSize=60&fontColor=00e5ff" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&color=6A11CB&center=true&vCenter=true&width=600&lines=Software+Developer;Python+Developer;2+Years+in+.NET;AI+and+Machine+Learning+Enthusiast" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&color=6A11CB&center=true&vCenter=true&width=600&lines=Python+Developer;2+Years+in+.NET;AI+and+Machine+Learning+Enthusiast" />
 </p>
 
 <p align="center">
