@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,100:6a11cb&height=250&section=header&text=text=ANISH%20KUMAR%20G&fontSize=60&fontColor=00e5ff" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,100:6a11cb&height=250&section=header&text=ANISH%20KUMAR%20G&fontSize=60&fontColor=00e5ff" />
 </p>
 
 <p align="center">
