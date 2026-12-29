@@ -7,15 +7,13 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID">
+  <a href="https://www.linkedin.com/in/g-anish-kumar-968895424">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" />
   </a>
   <a href="https://github.com/anishggkumar-lang">
     <img src="https://img.shields.io/badge/GitHub-Follow-6a11cb?style=for-the-badge&logo=github" />
   </a>
-  <a href="mailto:YOUR-EMAIL@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-00b8d4?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+
 </p>
 
 <h3 align="center">🛠️ Skills</h3>
